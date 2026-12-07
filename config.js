@@ -8,5 +8,6 @@ const CONFIG = {
     // { id: "kim123", name: "원작 소설 찾기" },
     { id: "bowmouse", name: "무비 앤 북" },
     { id: "yeirmkim", name: "장소 명소 탐방" },
+    { id: "lehai26", name: "영화 plus one 페이지" },
   ],
 };
